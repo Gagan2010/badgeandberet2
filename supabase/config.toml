@@ -1,0 +1,19 @@
+project_id = "ftiapvtjpzdgchzmswpu"
+
+[functions.create-razorpay-order]
+verify_jwt = false
+
+[functions.delete-user]
+verify_jwt = false
+
+[functions.send-community-notification]
+verify_jwt = true
+
+[functions.send-notification-email]
+verify_jwt = true
+
+[functions.verify-razorpay-payment]
+verify_jwt = false
+
+[functions.create-teacher]
+verify_jwt = false
